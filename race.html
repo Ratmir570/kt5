@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Nissan GT-R R34</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    height: 100vh;
+    overflow: hidden;
+    background: 
+      radial-gradient(circle at 75% calc(100% - 175px), #fff3b0 25px, #ff7b00 55px, rgba(255, 84, 0, 0.25) 95px, transparent 100px),
+      linear-gradient(to top, #1b3b2b 0%, #1b3b2b 180px, transparent 180px),
+      linear-gradient(to bottom, #1a103c 0%, #5c255c 35%, #c84b31 70%, #f39c12 100%);
+    position: relative;
+  }
+
+  body::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 140px;
+    background: #222228;
+    border-top: 6px solid #555;
+    z-index: 0;
+  }
+
+  body::after {
+    content: "";
+    position: absolute;
+    bottom: 68px;
+    width: 100%;
+    height: 6px;
+    background: repeating-linear-gradient(to right, #ffffff 0, #ffffff 40px, transparent 40px, transparent 80px);
+    z-index: 1;
+  }
+
+  .gtr {
+    position: absolute;
+    bottom: 52px;
+    width: 200px;
+    height: 30px;
+    background: linear-gradient(to bottom, #0055d4 0%, #003b99 80%, #111 80%);
+    border-radius: 6px 14px 4px 4px;
+    box-shadow: 
+      inset -12px 4px 0 #e0f7fa,
+      16px 2px 16px 1px rgba(224, 247, 250, 0.45),
+      inset 8px 6px 0 #ff1744,
+      0 14px 12px rgba(0,0,0,0.65);
+    animation: drive 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    z-index: 2;
+  }
+
+  .gtr::before {
+    content: "";
+    position: absolute;
+    top: -22px;
+    left: 36px;
+    width: 104px;
+    height: 24px;
+    background: #0047b3;
+    border-radius: 16px 26px 0 0;
+    background-image: linear-gradient(to right, #1c2833 44%, #0047b3 44%, #0047b3 51%, #1c2833 51%);
+    border: 3px solid #0047b3;
+    border-bottom: none;
+    box-shadow: 
+      -34px 12px 0 -9px #111,
+      -32px 6px 0 -7px #003b99;
+  }
+
+  .gtr::after {
+    content: "";
+    position: absolute;
+    bottom: -14px;
+    left: 24px;
+    width: 34px;
+    height: 34px;
+    background: radial-gradient(circle, #b0bec5 18%, #263238 24%, #263238 45%, #111 50%);
+    border-radius: 50%;
+    box-shadow: 
+      118px 0 0 #111,
+      118px 0 0 -8px #263238,
+      118px 0 0 -14px #b0bec5;
+  }
+
+  @keyframes drive {
+    0% {
+      transform: translateX(-220px);
+    }
+    100% {
+      transform: translateX(calc(100vw - 250px));
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="gtr"></div>
+
+</body>
+</html>
